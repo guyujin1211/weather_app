@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #eef2f7;
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* 모바일 기준 최대 너비 500px 제한 */
+.app-container {
+  width: 100%;
+  max-width: 500px;
+  min-height: 100vh;
+  background-color: #f8fafc;
+  padding: 20px 16px 32px;
+  box-shadow: 0 0 24px rgba(15, 23, 42, 0.06);
+}
+
+/* 상단 헤더 */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #0284c7;
+  background-color: #e0f2fe;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.badge.fallback {
+  color: #b45309;
+  background-color: #fef3c7;
+}
+
+.updated-time {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.refresh-btn {
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.refresh-btn:active {
+  background-color: #f1f5f9;
+}
+
+/* 메인 기온 카드 */
+.hero-card {
+  background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 26px 22px;
+  margin-bottom: 16px;
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.18);
+}
+
+.hero-label {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.hero-temp {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 8px 0 10px;
+}
+
+.hero-temp .unit {
+  font-size: 24px;
+  font-weight: 500;
+  margin-left: 2px;
+}
+
+.status-message {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* 8개 세부 지표 그리드 */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.metric-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.metric-card.full-width {
+  grid-column: span 2;
+}
+
+.metric-title {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.metric-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+}

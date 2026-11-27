@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="app-container">
+        <header class="app-header">
+            <div>
+                <span id="location-badge" class="badge">위치 확인 중...</span>
+                <p id="updated-time" class="updated-time">-</p>
+            </div>
+            <button id="refresh-btn" class="refresh-btn" type="button" aria-label="새로고침">
+                새로고침
+            </button>
+        </header>
+
+        <section class="hero-card">
+            <p class="hero-label">현재 기온</p>
+            <div class="hero-temp">
+                <span id="temperature">--</span><span class="unit">°C</span>
+            </div>
+            <p id="status-message" class="status-message">날씨 데이터를 불러오는 중입니다...</p>
+        </section>
+
+        <section class="metrics-grid" aria-label="상세 날씨 지표">
+            <article class="metric-card">
+                <span class="metric-title">습도</span>
+                <strong id="humidity" class="metric-value">--</strong>
+            </article>
+
+            <article class="metric-card">
+                <span class="metric-title">강수량</span>
+                <strong id="precipitation" class="metric-value">--</strong>
+            </article>
+
+            <article class="metric-card">
+                <span class="metric-title">기압</span>
+                <strong id="pressure" class="metric-value">--</strong>
+            </article>
+
+            <article class="metric-card">
+                <span class="metric-title">적설량</span>
+                <strong id="snowDepth" class="metric-value">--</strong>
+            </article>
+
+            <article class="metric-card">
+                <span class="metric-title">가시거리</span>
+                <strong id="visibilityKm" class="metric-value">--</strong>
+            </article>
+
+            <article class="metric-card">
+                <span class="metric-title">UV 지수</span>
+                <strong id="uvIndex" class="metric-value">--</strong>
+            </article>
+
+            <article class="metric-card full-width">
+                <span class="metric-title">파도 높이</span>
+                <strong id="waveHeight" class="metric-value">--</strong>
+            </article>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+    
+</body>
+</html>
